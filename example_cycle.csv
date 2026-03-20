@@ -1,0 +1,358 @@
+FUNCTION NAME,NUM,TIME,ACTIVE,SAFE
+Begin,106,0,,Yes
+18 to Waste,64,3,AGCT5678,Yes
+18 to Column,42,10,AGCT5678,Yes
+Reverse flush,2,10,AGCT5678,Yes
+Block flush,1,4,AGCT5678,Yes
+Phos Prep,101,3,AGCT5678,Yes
+Column 1 On,140,0,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+5 to Waste,54,1.7,,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Wait,103,30,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Column 1 Off,141,0,AGCT5678,Yes
+Column 2 On,142,0,AGCT5678,Yes
+18 to Waste,64,4,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+5 to Waste,54,1.7,,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Wait,103,30,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Column 2 Off,143,0,AGCT5678,Yes
+Column 3 On,144,0,AGCT5678,Yes
+18 to Waste,64,4,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+5 to Waste,54,1.7,,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Wait,103,30,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Column 3 Off,145,0,AGCT5678,Yes
+Column 4 On,146,0,AGCT5678,Yes
+18 to Waste,64,4,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+5 to Waste,54,1.7,,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Wait,103,30,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Tet to Column,34,0.5,AGCT5678,Yes
+5 to Column,29,0.5,AGCT5678,Yes
+Column 4 Off,147,0,AGCT5678,Yes
+18 to Waste,64,4,,Yes
+Wait,103,300,AGCT5678,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Phos Prep,101,3,,Yes
+Column 1 On,140,0,,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Wait,103,60,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 1 Off,141,0,,Yes
+Column 2 On,142,0,,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Wait,103,60,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 2 Off,143,0,,Yes
+Column 3 On,144,0,,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Wait,103,60,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 3 Off,145,0,,Yes
+Column 4 On,146,0,,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Wait,103,60,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 4 Off,147,0,,Yes
+18 to Waste,64,4,,Yes
+Wait,103,300,AGCT5678,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Phos Prep,101,3,,Yes
+Column 1 On,140,0,,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 1 Off,141,0,,Yes
+Column 2 On,142,0,,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 2 Off,143,0,,Yes
+Column 3 On,144,0,,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 3 Off,145,0,,Yes
+Column 4 On,146,0,,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Block Vent,111,2,AGCT5678,Yes
+A to Column,25,8,A,Yes
+G to Column,26,8,G,Yes
+C to Column,27,8,C,Yes
+T to Column,28,8,T,Yes
+5 to Column,29,8,5,Yes
+6 to Column,30,8,6,Yes
+7 to Column,31,8,7,Yes
+8 to Column,32,8,8,Yes
+Column 4 Off,147,0,,Yes
+18 to Waste,64,4,,Yes
+Wait,103,750,AGCT5678,Yes
+Wait,103,750,AGCT5678,Yes
+Reverse flush,2,7,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+18 to Waste,64,4,,Yes
+18 to Column,42,10,AGCT5678,Yes
+Reverse flush,2,7,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+15 to Column,41,30,AGCT5678,Yes
+18 to Waste,64,4,,Yes
+Block flush,1,3,AGCT5678,Yes
+Wait,103,45,AGCT5678,Yes
+18 to Column,42,8,AGCT5678,Yes
+Flush to Waste,4,6,AGCT5678,Yes
+18 to Column,42,8,AGCT5678,Yes
+Reverse flush,2,7,AGCT5678,Yes
+18 to Column,42,8,AGCT5678,Yes
+Reverse flush,2,5,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+Start Detrityl,105,0,AGCT5678,Yes
+18 to Waste,64,4,AGCT5678,Yes
+18 to Column,42,10,AGCT5678,Yes
+Reverse flush,2,7,AGCT5678,Yes
+Block flush,1,3,AGCT5678,Yes
+If Monitoring,167,0,,Yes
+19 to Column,44,35,AGCT5678,Yes
+14 to Column,40,3,AGCT5678,No
+Monitor Trityls,135,0,AGCT5678,No
+14 to Column,40,50,AGCT5678,No
+Monitor noise,136,0,AGCT5678,No
+14 to Column,40,10,AGCT5678,No
+Stop monitor,137,0,AGCT5678,No
+18 to Column,42,10,AGCT5678,No
+Reverse flush,2,8,AGCT5678,No
+If not Monitoring,168,0,,Yes
+14 to Column,40,6,AGCT5678,No
+Trityl Flush,3,5,CT5678,No
+14 to Column,40,6,AGCT5678,No
+Wait,103,5,AGCT5678,No
+Trityl Flush,3,5,AGCT5678,Yes
+14 to Column,40,6,AGCT5678,Yes
+Wait,103,5,AGCT5678,Yes
+Trityl Flush,3,5,AGCT5678,Yes
+18 to Column,42,10,AGCT5678,No
+Trityl Flush,3,8,AGCT5678,Yes
+End Monitoring,169,0,,Yes
+18 to Column,42,8,AGCT5678,Yes
+Reverse flush,2,7,AGCT5678,Yes
+Block flush,1,4,AGCT5678,Yes
+End,107,0,,Yes
