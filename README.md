@@ -94,7 +94,7 @@ Column meanings:
 - `FUNCTION NAME`: human-readable operation name such as `Begin` or `Tet to Column`. This is used for readability and is not strictly required during encoding.
 - `NUM`: numeric function code; if `NUM` is left blank during encoding, the script will try to infer it from `FUNCTION NAME`
 - `TIME`: duration in seconds; encoded internally at 0.1 second resolution
-- `ACTIVE`: A label mask such as `AGCT5678`, indicating which reagent lines are active during the corresponding cycle step.
+- `ACTIVE`: A label mask such as `AGCT5678`, defining for which bases/modifiers the corresponding cycle step is active.
 - `SAFE`: flags whether the corresponding step is safe for interruption; `Yes` or `No`; the parser also accepts `1`, `0`, and common true/false abbreviations.
 
 Formatting note:
