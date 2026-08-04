@@ -5,6 +5,7 @@
 It has been developed as a part of the following work:
 
 Dasgupta, A., Golojuch, S., Xiao, L. *et al.* A versatile strategy for oligonucleotide functionalization via on-support phosphitylation. *Nat. Chem.* (2026).
+
 [![DOI:10.1038/s41557-026-02214-6](https://zenodo.org/badge/DOI/10.1038/s41557-026-02214-6.svg)](https://doi.org/10.1038/s41557-026-02214-6)
 
 The repository contains the `cycle.py` script and two example files:
